@@ -40,6 +40,10 @@ cd ports-and-cables
 
 Everything — photos, styles, and scripts — is embedded in the single `index.html` file, so it also works offline with no libraries, accounts, or network requests.
 
+## License
+
+Released under the [MIT License](LICENSE). © 2026 Richard Tokar. Teachers: feel free to use and adapt it with your classes.
+
 ## About
 
 Built by [Richard Tokar](https://richardtokar.us), Computer Technology teacher at OCM BOCES.
